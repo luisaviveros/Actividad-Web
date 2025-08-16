@@ -1,0 +1,55 @@
+.todo-container {
+  background-color: #1e1e2f;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: auto;
+}
+
+select, input, button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background-color: #0077ff;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  background-color: #2a2a3d;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task.low .tag {
+  background-color: #0055ff;
+}
+
+.task.medium .tag {
+  background-color: #ffb700;
+}
+
+.task.high .tag {
+  background-color: #ff3b3b;
+}
+
+.tag {
+  color: white;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+}
